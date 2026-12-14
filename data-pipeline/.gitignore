@@ -1,0 +1,14 @@
+# Generated data is big and can be recreated with generate_data.py
+data/
+output/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Notebooks and editors
+.ipynb_checkpoints/
+.vscode/
+.idea/
